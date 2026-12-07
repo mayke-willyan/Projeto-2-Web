@@ -1,0 +1,210 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-color: #1C1410;
+    color: #f5ebe0;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #D9C3A5;
+}
+
+h1{
+    color: #F57C00;
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 1.4rem;
+    padding: 2vh 3vw;
+
+    background-color: #120D0B;
+    border-bottom: 2px solid  #BF5B3A;
+}
+
+.nav-itens{
+    display: flex;
+    gap: 3vw;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: 2vw;
+    gap: 2vw;
+}
+
+.logo img{
+    width: 4vw;
+}
+
+.main{
+    flex: 1;
+    display: flex;
+}
+
+.main-container{
+    flex: 1;
+    max-width: 2000px;
+    margin: 0 auto;
+
+    padding: 3vw 3vw 5vw;
+
+    border-left: #BF5B3A solid 2px;
+    border-right: #BF5B3A solid 2px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo-pagina{
+    text-align: center;
+    padding: 1vh 2vw 1vh;
+}
+
+.titulo-pagina h1{
+    font-size: 3vw;
+    margin: 0 0 1vh;
+}
+
+.titulo-pagina p{
+    font-size: 1.4vw;
+    color: #D9C3A5;
+    margin: 0;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 3vh 3vw 6vh;
+}
+
+.card{
+
+    width: 20vw;
+    text-align: center;
+
+    background-color: #2A1D17;
+    border: 2px solid #BF5B3A;
+    border-radius: 15px;
+    padding-bottom: 3vh;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-1vh);
+    box-shadow: 0 1vh 3vh rgba(0, 0, 0, 0.5);
+}
+
+.card img{
+    width: 300px;
+    height: 25vh;
+    background-color: #2A1D17;
+
+    border-radius: 60px;
+
+    padding: 15px;
+}
+
+.card h3{
+    font-size: 1.2vw;
+    color: #FFF8E7;
+    margin: 2vh 1vw 0.5vh;
+}
+
+.card p{
+    font-size: 1vw;
+    color: #D9C3A5;
+    margin: 0 1vw;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 2vh;
+    padding: 1.2vh 2vw;
+    background-color: #F57C00;
+    color: #1C1410;
+    font-weight: 500;
+    font-size: 1.1vw;
+    border-radius: 40px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover{
+    background-color: #FFA040;
+    color: #1C1410;
+}
+
+@media (max-width: 800px){
+    .nav-container{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2vh 4vw;
+        font-size: 3.2vw;
+    }
+    .logo{ 
+        font-size: 5vw; gap: 3vw; 
+    }
+
+    .logo img{
+        width: 9vw; 
+    }
+    .nav-itens{
+        gap: 5vw; 
+    }
+    .titulo-pagina h1{
+        font-size: 7vw; 
+    }
+    .titulo-pagina p{
+        font-size: 3.8vw; 
+    }
+
+   .cards{
+        display: grid;
+        align-items: center;
+        gap: 4vh;
+        margin-bottom: 5vh;
+    }
+
+    .card{
+        width: 80vh;
+    }
+
+    .card img{
+        height: 30vh;
+    }
+    .card h3{
+        font-size: 5vw; 
+    }
+    .card p{ 
+        font-size: 3.8vw; 
+    }
+    .btn{
+        font-size: 3.8vw; padding: 1.5vh 6vw; 
+    }
+}
