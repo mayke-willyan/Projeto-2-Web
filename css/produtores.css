@@ -165,8 +165,7 @@ h1{
 
 @media (max-width: 800px){
     .nav-container{
-        
-        background-color: red;
+    
         flex-wrap: wrap;
         justify-content: center;
         gap: 2vh 4vw;
